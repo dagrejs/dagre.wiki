@@ -104,46 +104,43 @@ Here's a quick example of how to set up nodes and edges:
 
 ```js
 // Create a new directed graph
-var g = new dagre.Digraph();
+var g = new dagre.graphlib.Graph();
+
+// Default to assigning a new object as a label for each new edge.
+g.setDefaultEdgeLabel(function() { return {}; });
 
 // Add nodes to the graph. The first argument is the node id. The second is
 // metadata about the node. In this case we're going to add labels to each of
 // our nodes.
-g.addNode("kspacey",    { label: "Kevin Spacey",  width: 144, height: 100 });
-g.addNode("swilliams",  { label: "Saul Williams", width: 160, height: 100 });
-g.addNode("bpitt",      { label: "Brad Pitt",     width: 108, height: 100 });
-g.addNode("hford",      { label: "Harrison Ford", width: 168, height: 100 });
-g.addNode("lwilson",    { label: "Luke Wilson",   width: 144, height: 100 });
-g.addNode("kbacon",     { label: "Kevin Bacon",   width: 121, height: 100 });
+g.setNode("kspacey",    { label: "Kevin Spacey",  width: 144, height: 100 });
+g.setNode("swilliams",  { label: "Saul Williams", width: 160, height: 100 });
+g.setNode("bpitt",      { label: "Brad Pitt",     width: 108, height: 100 });
+g.setNode("hford",      { label: "Harrison Ford", width: 168, height: 100 });
+g.setNode("lwilson",    { label: "Luke Wilson",   width: 144, height: 100 });
+g.setNode("kbacon",     { label: "Kevin Bacon",   width: 121, height: 100 });
 
-// Add edges to the graph. The first argument is the edge id. Here we use null
-// to indicate that an arbitrary edge id can be assigned automatically. The
-// second argument is the source of the edge. The third argument is the target
-// of the edge.
-g.addEdge(null, "kspacey",   "swilliams");
-g.addEdge(null, "swilliams", "kbacon");
-g.addEdge(null, "bpitt",     "kbacon");
-g.addEdge(null, "hford",     "lwilson");
-g.addEdge(null, "lwilson",   "kbacon");
+// Add edges to the graph.
+g.setEdge("kspacey",   "swilliams");
+g.setEdge("swilliams", "kbacon");
+g.setEdge("bpitt",     "kbacon");
+g.setEdge("hford",     "lwilson");
+g.setEdge("lwilson",   "kbacon");
 ```
 
 Next we can ask dagre to do the layout for these nodes and edges. This is done
 with the following code:
 
 ```js
-var layout = dagre.layout().run(g);
+dagre.layout(g);
 ```
 
-An object with layout information will be attached to each node and edge under
-the `dagre` property.
-
-The node's `dagre` object has the following properties:
+The graph is update with layout information. Nodes get the following properties:
 
 * **x** - the x-coordinate of the center of the node
 * **y** - the y-coordinate of the center of the node
 
-The edge's `dagre` object has a `points` property, which is an array of objects
-with the following properties:
+Edges get a `points` property that includes control point coordinates for the edge
+with points where the edge intersects with the node, assuming a rectangular shape:
 
 * **x** - the x-coordinate for the center of this bend in the edge
 * **y** - the y-coordinate for the center of this bend in the edge
@@ -151,61 +148,38 @@ with the following properties:
 For example, the following layout information is generated for the above objects:
 
 ```js
-layout.eachNode(function(u, value) {
-    console.log("Node " + u + ": " + JSON.stringify(value));
+g.nodes().forEach(function(v) {
+     console.log("Node " + v + ": " + JSON.stringify(g.node(v)));
 });
-layout.eachEdge(function(e, u, v, value) {
-    console.log("Edge " + u + " -> " + v + ": " + JSON.stringify(value));
+g.edges().forEach(function(e) {
+    console.log("Edge " + e.v + " -> " + e.w + ": " + JSON.stringify(g.edge(e)));
 });
 ```
 
 Prints:
 
 ```
-Node kspacey: {"id":"kspacey","width":144,"height":100,"rank":0,"order":0,"ul":0,"ur":0,"dl":0,"dr":0,"x":84,"y":50}
-Node swilliams: {"id":"swilliams","width":168,"height":100,"rank":2,"order":0,"ul":0,"ur":0,"dl":0,"dr":0,"x":84,"y":180}
-Node bpitt: {"id":"bpitt","width":108,"height":100,"rank":2,"order":1,"ul":188,"ur":188,"dl":188,"dr":188,"x":272,"y":180}
-Node hford: {"id":"hford","width":168,"height":100,"rank":0,"order":1,"ul":364,"ur":364,"dl":364,"dr":364,"x":448,"y":50}
-Node lwilson: {"id":"lwilson","width":144,"height":100,"rank":2,"order":2,"ul":364,"ur":364,"dl":364,"dr":364,"x":448,"y":180}
-Node kbacon: {"id":"kbacon","width":121,"height":100,"rank":4,"order":0,"ul":188,"ur":188,"dl":0,"dr":364,"x":272,"y":310}
+Node kspacey: {"label":"Kevin Spacey","width":144,"height":100,"x":80,"y":50}
+Node swilliams: {"label":"Saul Williams","width":160,"height":100,"x":80,"y":200}
+Node bpitt: {"label":"Brad Pitt","width":108,"height":100,"x":264,"y":200}
+Node hford: {"label":"Harrison Ford","width":168,"height":100,"x":440,"y":50}
+Node lwilson: {"label":"Luke Wilson","width":144,"height":100,"x":440,"y":200}
+Node kbacon: {"label":"Kevin Bacon","width":121,"height":100,"x":264,"y":350}
 
-Edge kspacey -> swilliams: {"points":[{"x":84,"y":115,"ul":0,"ur":0,"dl":0,"dr":0}],"id":"_E0","minLen":2,"width":0,"height":0}
-Edge swilliams -> kbacon: {"points":[{"x":84,"y":245,"ul":0,"ur":0,"dl":0,"dr":0}],"id":"_E1","minLen":2,"width":0,"height":0}
-Edge bpitt -> kbacon: {"points":[{"x":272,"y":245,"ul":188,"ur":188,"dl":188,"dr":188}],"id":"_E2","minLen":2,"width":0,"height":0}
-Edge hford -> lwilson: {"points":[{"x":448,"y":115,"ul":364,"ur":364,"dl":364,"dr":364}],"id":"_E3","minLen":2,"width":0,"height":0}
-Edge lwilson -> kbacon: {"points":[{"x":448,"y":245,"ul":364,"ur":364,"dl":364,"dr":364}],"id":"_E4","minLen":2,"width":0,"height":0}
+Edge kspacey -> swilliams: {"points":[{"x":80,"y":100},{"x":80,"y":125},{"x":80,"y":150}]}
+Edge swilliams -> kbacon: {"points":[{"x":80,"y":250},{"x":80,"y":275},{"x":203.5,"y":325.3396739130435}]}
+Edge bpitt -> kbacon: {"points":[{"x":264,"y":250},{"x":264,"y":275},{"x":264,"y":300}]}
+Edge hford -> lwilson: {"points":[{"x":440,"y":100},{"x":440,"y":125},{"x":440,"y":150}]}
+Edge lwilson -> kbacon: {"points":[{"x":440,"y":250},{"x":440,"y":275},{"x":324.5,"y":324.21875}]}
 ```
-Besides just the `x` and `y` coordinates there are other debug attributes that
-are not guaranteed to be present.
 
 ### Configuring the Layout
 
-Here are a few methods you can call on the layout object to change layout behavior:
-
-* `debugLevel(x)` sets the level of logging verbosity to the number `x`. Currently 4 is th max.
-* `nodeSep(x)` sets the separation between adjacent nodes in the same rank to `x` pixels.
-* `edgeSep(x)` sets the separation between adjacent edges in the same rank to `x` pixels.
-* `rankSep(x)` sets the sepration between ranks in the layout to `x` pixels.
-* `rankDir(x)` sets the direction of the layout.
-    * Defaults to `"TB"` for top-to-bottom layout
-    * `"LR"` sets layout to left-to-right
-
-For example, to set node separation to 20 pixels and the rank direction to left-to-right:
-
-```js
-var layout = dagre.layout()
-                  .nodeSep(20)
-                  .rankDir("LR")
-                  .run(g);
-```
-
-### Input Graph
-
-The input graph supplied for layout can have the following attributes:
+The layout can be configured by either setting the properties in the table below on the appropriate objects in the graph or by passing a second arg to layout with these properties set. The latter takes precedence.
 
 Object | Attribute | Default | Description
 ------ | --------- | ------- | -----------
-graph  | rankDir   | TB      | Direction for rank nodes. Can be `TB`, `BT`, `LR`, or `RL`, where T = top, B = bottom, L = left, and R = right.
+graph  | rankdir   | TB      | Direction for rank nodes. Can be `TB`, `BT`, `LR`, or `RL`, where T = top, B = bottom, L = left, and R = right.
 node   | height    |         | The height of the node.
 node   | width     |         | The width of the node.
 edge   | minLen    | 1       | The number of ranks to keep between the source and target of the edge.
