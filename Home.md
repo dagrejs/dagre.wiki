@@ -29,7 +29,7 @@ the client-side.
 
 3. **Rendering agnostic**. Dagre requires only very basic information to lay out
    graphs, such as the dimensions of nodes. You're free to render the graph using
-   whatever technology you prefer. We use [D3][]
+   whatever technology you prefer. We use [D3](https://github.com/mbostock/d3)
    in some of our examples and highly recommend it if you plan to render using
    CSS and SVG.
 
@@ -72,7 +72,7 @@ There are a couple of options for rendering:
 
 * [dagre-d3](https://github.com/cpettitt/dagre-d3) is a D3-based renderer for
   dagre.
-* [JointJS][] is a renderer that provides facilities for editing a graph after
+* [JointJS](http://www.jointjs.com/) is a renderer that provides facilities for editing a graph after
   it has been rendered.
 
 ### An Example Layout
@@ -213,7 +213,7 @@ edge   | points    | An array of { x, y } pairs for the control points of the ed
 Dagre has been included as a part of some very cool projects. Here are just a
 few that stand out:
 
-[JointJS][] has a plugin that uses dagre for layout. JointJS focuses on
+[JointJS](http://www.jointjs.com/) has a plugin that uses dagre for layout. JointJS focuses on
 rendering and interaction with diagrams, which synergizes well with Dagre. If
 you want the ability to move nodes and manipulate edges interactively, this is
 a good place to start!
