@@ -3,7 +3,7 @@ the client-side.
 
 # Table of Contents
 
-* Design Priorities(#design-priorities)
+* [Design Priorities](#design-priorities)
 * [Installing](#installing)
     * [NPM Install](#npm-install)
     * [Bower Install](#bower-install)
