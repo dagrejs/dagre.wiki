@@ -9,6 +9,10 @@ the client-side.
     * [Bower Install](#bower-install)
     * [Source Build](#source-build)
 * [Using Dagre](#using-dagre)
+    * [Configuring the Layout](#configuring-the-layout)
+    * [The Output Graph](#output-graph)
+* [Third-party Examples](#third-party-examples)
+* [Recommended Reading](#recommended-reading)
 * [Bug Tracking](/cpettitt/dagre/issues)
 * [[Contributing]]
 * [License](#license)
@@ -204,7 +208,26 @@ node   | x         | The x-coordinate for the center of the node.
 node   | y         | The y-coordinate for the center of the node.
 edge   | points    | An array of { x, y } pairs for the control points of the edge.
 
-### Recommend Reading
+## Third Party Examples
+
+Dagre has been included as a part of some very cool projects. Here are just a
+few that stand out:
+
+[JointJS][] has a plugin that uses dagre for layout. JointJS focuses on
+rendering and interaction with diagrams, which synergizes well with Dagre. If
+you want the ability to move nodes and manipulate edges interactively, this is
+a good place to start!
+
+Jonathan Mace has a
+[demo](http://cs.brown.edu/people/jcmace/d3/graph.html?id=small.json) that
+makes it possible to interactively explore graphs. In his demo, you can
+highlight paths, collapse subgraphs, via detailed node information, and more!
+
+[nomnoml](http://www.nomnoml.com/) is a tool for drawing UML diagrams in a
+browser. It uses a custom renderer with dagre to draw the diagrams in an
+HTML5 canvas.
+
+## Recommended Reading
 
 This work was produced by taking advantage of many papers and books. If you're
 interested in how dagre works internally here are some of the most important
@@ -231,26 +254,6 @@ For positioning (or coordinate assignment), we derived our algorithm from
 *Brandes and Köpf, "Fast and Simple Horizontal Coordinate Assignment"*. We made
 some some adjustments to get tighter graphs when node and edges sizes vary
 greatly.
-
-## Third Party Examples
-
-Dagre has been included as a part of some very cool projects. Here are just a
-few that stand out:
-
-[JointJS][] has a plugin that uses dagre for layout. JointJS focuses on
-rendering and interaction with diagrams, which synergizes well with Dagre. If
-you want the ability to move nodes and manipulate edges interactively, this is
-a good place to start!
-
-Jonathan Mace has a
-[demo](http://cs.brown.edu/people/jcmace/d3/graph.html?id=small.json) that
-makes it possible to interactively explore graphs. In his demo, you can
-highlight paths, collapse subgraphs, via detailed node information, and more!
-
-[nomnoml](http://www.nomnoml.com/) is a tool for drawing UML diagrams in a
-browser. It uses a custom renderer with dagre to draw the diagrams in an
-HTML5 canvas.
-
 
 ## License
 
