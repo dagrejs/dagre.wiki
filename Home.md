@@ -238,9 +238,8 @@ Drawing Directed Graphs"*, which gives both an excellent high level overview of
 the phases involved in layered drawing as well as diving into the details and
 problems of each of the phases. Besides the basic skeleton, we specifically
 used the technique described in the paper to produce an acyclic graph, and we
-use the idea of a minimum spanning tree for ranking.  We do not currently use
-the network simplex algorithm for ranking. If there is one paper to start with
-when learning about layered graph drawing, this seems to be it!
+use the network simplex algorithm for ranking. If there is one paper to start
+with when learning about layered graph drawing, this is it!
 
 For crossing minimization we used *Jünger and Mutzel, "2-Layer Straightline
 Crossing Minimization"*, which provides a comparison of the performance of
@@ -254,6 +253,14 @@ For positioning (or coordinate assignment), we derived our algorithm from
 *Brandes and Köpf, "Fast and Simple Horizontal Coordinate Assignment"*. We made
 some some adjustments to get tighter graphs when node and edges sizes vary
 greatly.
+
+The implementation for clustering derives extensively from Sander, "Layout of
+Compound Directed Graphs." It is an excellent paper that details the impact
+of clustering on all phases of layout and also covers many of the associated
+problems. Crossing reduction with clustered graphs derives from two papers
+by Michael Forster, "Applying Crossing Reduction Strategies to Layered Compound
+Graphs" and "A Fast and Simple Heuristic for Constrained Two-Level Crossing
+Reduction."
 
 ## License
 
