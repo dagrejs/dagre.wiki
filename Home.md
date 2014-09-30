@@ -254,13 +254,13 @@ For positioning (or coordinate assignment), we derived our algorithm from
 some some adjustments to get tighter graphs when node and edges sizes vary
 greatly.
 
-The implementation for clustering derives extensively from Sander, "Layout of
-Compound Directed Graphs." It is an excellent paper that details the impact
+The implementation for clustering derives extensively from Sander, *"Layout of
+Compound Directed Graphs."* It is an excellent paper that details the impact
 of clustering on all phases of layout and also covers many of the associated
 problems. Crossing reduction with clustered graphs derives from two papers
-by Michael Forster, "Applying Crossing Reduction Strategies to Layered Compound
-Graphs" and "A Fast and Simple Heuristic for Constrained Two-Level Crossing
-Reduction."
+by Michael Forster, *"Applying Crossing Reduction Strategies to Layered Compound
+Graphs"* and *"A Fast and Simple Heuristic for Constrained Two-Level Crossing
+Reduction."*
 
 ## License
 
