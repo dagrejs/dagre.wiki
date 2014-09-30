@@ -1,7 +1,19 @@
 Dagre is a JavaScript library that makes it easy to lay out directed graphs on
 the client-side.
 
-Key priorities for this library are:
+# Table of Contents
+
+* Design Priorities(#design-priorities)
+* [Installing](#installing)
+    * [NPM Install](#npm-install)
+    * [Bower Install](#bower-install)
+    * [Source Build](#source-build)
+* [Bug Tracking](/cpettitt/dagre/issues)
+* [[Contributing]]
+* [License](#license)
+
+
+## Design Priorities
 
 1. **Completely client-side computed layout**. There are great, feature-rich
    alternatives, like [graphviz](http://www.graphviz.org), if client-side
@@ -15,17 +27,6 @@ Key priorities for this library are:
    whatever technology you prefer. We use [D3][]
    in some of our examples and highly recommend it if you plan to render using
    CSS and SVG.
-
-# Table of Contents
-
-* [Installing](#installing)
-    * [NPM Install](#npm-install)
-    * [Bower Install](#bower-install)
-    * [Source Build](#source-build)
-* [Bug Tracking](/cpettitt/dagre/issues)
-* [[Contributing]]
-* [License](#license)
-
 
 ## Installing 
 
