@@ -7,6 +7,7 @@ the client-side.
 * [Installing](#installing)
     * [NPM Install](#npm-install)
     * [Bower Install](#bower-install)
+    * [Browser Scripts](#browser-scripts)
     * [Source Build](#source-build)
 * [Using Dagre](#using-dagre)
     * [Configuring the Layout](#configuring-the-layout)
@@ -48,6 +49,20 @@ To get dagre from npm, use:
 You can install dagre with bower using the following command:
 
     $ bower install dagre
+
+### Browser Scripts
+
+You can get the latest browser-ready scripts:
+
+* [dagre.js](http://cpettitt.github.io/project/dagre/latest/dagre.js)
+* [dagre.min.js](http://cpettitt.github.io/project/dagre/latest/dagre.min.js)
+
+You can also get the scripts for a particular version. For example, to get v0.5.1:
+
+* [dagre.js](http://cpettitt.github.io/project/dagre/v0.5.1/dagre.js)
+* [dagre.min.js](http://cpettitt.github.io/project/dagre/v0.5.1/dagre.min.js)
+
+Look at the [releases page](https://github.com/cpettitt/dagre/releases) to find a list of versions.
 
 ### Source Build
 
