@@ -122,8 +122,11 @@ determined the space needed for a node.
 Here's a quick example of how to set up nodes and edges:
 
 ```js
-// Create a new directed graph
+// Create a new directed graph 
 var g = new dagre.graphlib.Graph();
+
+// Set an object for the graph label
+g.setGraph({});
 
 // Default to assigning a new object as a label for each new edge.
 g.setDefaultEdgeLabel(function() { return {}; });
