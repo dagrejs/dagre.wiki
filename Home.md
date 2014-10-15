@@ -199,20 +199,22 @@ Edge lwilson -> kbacon: {"points":[{"x":440,"y":250},{"x":440,"y":275},{"x":324.
 
 The layout can be configured by either setting the properties in the table below on the appropriate objects in the graph or by passing a second arg to layout with these properties set. The latter takes precedence.
 
-Object | Attribute | Default | Description
------- | --------- | ------- | -----------
-graph  | rankdir   | TB      | Direction for rank nodes. Can be `TB`, `BT`, `LR`, or `RL`, where T = top, B = bottom, L = left, and R = right.
-graph  | nodesep   | 50      | Number of pixels that separate nodes horizontally in the layout.
-graph  | edgesep   | 10      | Number of pixels that separate edges horizontally in the layout.
-graph  | ranksep   | 50      | Number of pixels between each rank in the layout.
-graph  | marginx   | 0       | Number of pixels to use as a margin around the left and right of the graph.
-graph  | marginy   | 0       | Number of pixels to use as a margin around the top and bottom of the graph.
-node   | width     | 0       | The width of the node in pixels.
-node   | height    | 0       | The height of the node in pixels.
-edge   | minlen    | 1       | The number of ranks to keep between the source and target of the edge.
-edge   | weight    | 1       | The weight to assign edges. Higher weight edges are generally made shorter and straighter than lower weight edges.
-node   | width     | 0       | The width of the edge label in pixels.
-node   | height    | 0       | The height of the edge label in pixels.
+Object | Attribute   | Default | Description
+------ | ----------- | ------- | -----------
+graph  | rankdir     | TB      | Direction for rank nodes. Can be `TB`, `BT`, `LR`, or `RL`, where T = top, B = bottom, L = left, and R = right.
+graph  | nodesep     | 50      | Number of pixels that separate nodes horizontally in the layout.
+graph  | edgesep     | 10      | Number of pixels that separate edges horizontally in the layout.
+graph  | ranksep     | 50      | Number of pixels between each rank in the layout.
+graph  | marginx     | 0       | Number of pixels to use as a margin around the left and right of the graph.
+graph  | marginy     | 0       | Number of pixels to use as a margin around the top and bottom of the graph.
+node   | width       | 0       | The width of the node in pixels.
+node   | height      | 0       | The height of the node in pixels.
+edge   | minlen      | 1       | The number of ranks to keep between the source and target of the edge.
+edge   | weight      | 1       | The weight to assign edges. Higher weight edges are generally made shorter and straighter than lower weight edges.
+edge   | width       | 0       | The width of the edge label in pixels.
+edge   | height      | 0       | The height of the edge label in pixels.
+edge   | labelpos    | r       | Where to place the label relative to the edge. `l` = left, `c` = center `r` = right.
+edge   | labeloffset | 10    | How many pixels to move the label away from the edge. Applies only when labelpos is `l` or `r`.
 
 ### Output Graph
 
