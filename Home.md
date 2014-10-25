@@ -10,6 +10,7 @@ the client-side.
     * [Browser Scripts](#browser-scripts)
     * [Source Build](#source-build)
 * [Using Dagre](#using-dagre)
+    * [A Note on Rendering](#a-note-on-rendering)
     * [Configuring the Layout](#configuring-the-layout)
     * [The Output Graph](#output-graph)
 * [Third-party Examples](#third-party-examples)
