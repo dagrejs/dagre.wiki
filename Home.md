@@ -108,7 +108,7 @@ var dagre = require("dagre");
 
 We use [graphlib](https://github.com/cpettitt/graphlib) to create graphs in
 dagre, so its probably worth taking a look at its
-[API](http://cpettitt.github.io/project/graphlib/latest/doc/index.html).
+[API](https://github.com/cpettitt/graphlib/wiki/API-Reference).
 Graphlib comes bundled with dagre. In this section, we'll show you how to
 create a simple graph.
 
