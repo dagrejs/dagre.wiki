@@ -272,7 +272,7 @@ Bilayer Cross Counting"*.
 
 For positioning (or coordinate assignment), we derived our algorithm from
 *Brandes and Köpf, "Fast and Simple Horizontal Coordinate Assignment"*. We made
-some some adjustments to get tighter graphs when node and edges sizes vary
+some adjustments to get tighter graphs when node and edges sizes vary
 greatly.
 
 The implementation for clustering derives extensively from Sander, *"Layout of
