@@ -5,7 +5,7 @@ the client-side.
 
 * [Design Priorities](#design-priorities)
 * [Installing](#installing)
-    * [NPM Install](#npm-install)
+    * [npm Install](#npm-install)
     * [Bower Install](#bower-install)
     * [Browser Scripts](#browser-scripts)
     * [Source Build](#source-build)
@@ -37,7 +37,7 @@ the client-side.
 
 ## Installing 
 
-### NPM Install
+### npm Install
 
 Before installing this library you need to install the [npm package manager](http://npmjs.org/).
 
