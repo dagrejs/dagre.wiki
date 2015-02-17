@@ -242,7 +242,7 @@ a good place to start!
 Jonathan Mace has a
 [demo](http://cs.brown.edu/people/jcmace/d3/graph.html?id=small.json) that
 makes it possible to interactively explore graphs. In his demo, you can
-highlight paths, collapse subgraphs, via detailed node information, and more!
+highlight paths, collapse subgraphs, view detailed node information, and more!
 
 [nomnoml](http://www.nomnoml.com/) is a tool for drawing UML diagrams in a
 browser. It uses a custom renderer with dagre to draw the diagrams in an
@@ -254,29 +254,29 @@ This work was produced by taking advantage of many papers and books. If you're
 interested in how dagre works internally here are some of the most important
 papers to read.
 
-The general skeleton for Dagre comes from *Gansner, et al., "A Technique for
-Drawing Directed Graphs"*, which gives both an excellent high level overview of
+The general skeleton for Dagre comes from [*Gansner, et al., "A Technique for
+Drawing Directed Graphs"*](http://www.graphviz.org/Documentation/TSE93.pdf), which gives both an excellent high level overview of
 the phases involved in layered drawing as well as diving into the details and
 problems of each of the phases. Besides the basic skeleton, we specifically
 used the technique described in the paper to produce an acyclic graph, and we
 use the network simplex algorithm for ranking. If there is one paper to start
 with when learning about layered graph drawing, this is it!
 
-For crossing minimization we used *Jünger and Mutzel, "2-Layer Straightline
-Crossing Minimization"*, which provides a comparison of the performance of
+For crossing minimization we used [*Jünger and Mutzel, "2-Layer Straightline
+Crossing Minimization"*](http://www.researchgate.net/profile/Petra_Mutzel/publication/30508315_2-Layer_Straightline_Crossing_Minimization_Performance_of_Exact_and_Heuristic_Algorithms/links/09e4150eabaf4cc7bd000000.pdf), which provides a comparison of the performance of
 various heuristics and exact algorithms for crossing minimization.
 
 For counting the number of edge crossings between two layers we use the `O(|E|
-log |V_small|)` algorithm described in *Barth, et al., "Simple and Efficient
-Bilayer Cross Counting"*.
+log |V_small|)` algorithm described in [*Barth, et al., "Simple and Efficient
+Bilayer Cross Counting"*](http://jgaa.info/accepted/2004/BarthMutzelJuenger2004.8.2.pdf).
 
 For positioning (or coordinate assignment), we derived our algorithm from
-*Brandes and Köpf, "Fast and Simple Horizontal Coordinate Assignment"*. We made
+[*Brandes and Köpf, "Fast and Simple Horizontal Coordinate Assignment"*](http://www.inf.uni-konstanz.de/algo/publications/bk-fshca-01.pdf). We made
 some adjustments to get tighter graphs when node and edges sizes vary
 greatly.
 
-The implementation for clustering derives extensively from Sander, *"Layout of
-Compound Directed Graphs."* It is an excellent paper that details the impact
+The implementation for clustering derives extensively from Sander, [*"Layout of
+Compound Directed Graphs."*](http://scidok.sulb.uni-saarland.de/volltexte/2005/359/pdf/tr-A03-96.pdf) It is an excellent paper that details the impact
 of clustering on all phases of layout and also covers many of the associated
 problems. Crossing reduction with clustered graphs derives from two papers
 by Michael Forster, *"Applying Crossing Reduction Strategies to Layered Compound
