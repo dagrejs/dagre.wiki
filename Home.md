@@ -84,7 +84,7 @@ As mentioned above, dagre's focus in on graph layout only. This means that you
 need something to actually render the graphs with the layout information from
 dagre.
 
-There are a couple of options for rendering:
+There are a few options for rendering:
 
 * [dagre-d3](https://github.com/cpettitt/dagre-d3) is a D3-based renderer for
   dagre.
