@@ -90,6 +90,7 @@ There are a couple of options for rendering:
   dagre.
 * [JointJS](http://www.jointjs.com/) is a renderer that provides facilities for editing a graph after
   it has been rendered.
+* [Cytoscape.js](http://js.cytoscape.org/) is a complete graph library, supporting visualisation and analysis usecases, that can use Dagre as a layout.  Cytoscape.js has sophisticated rendering that is specified by CSS-like stylesheets.
 
 ### An Example Layout
 
