@@ -11,6 +11,7 @@ the client-side.
     * [Source Build](#source-build)
 * [Using Dagre](#using-dagre)
     * [A Note on Rendering](#a-note-on-rendering)
+    * [An Example Layout](#an-example-layout)
     * [Configuring the Layout](#configuring-the-layout)
     * [The Output Graph](#output-graph)
 * [Third-party Examples](#third-party-examples)
