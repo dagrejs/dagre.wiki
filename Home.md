@@ -226,8 +226,8 @@ Object | Attribute | Description
 ------ | --------- | -----------
 graph  | height    | The height of the entire graph.
 graph  | width     | The width of the entire graph.
-node   | x         | The x-coordinate for the center of the node.
-node   | y         | The y-coordinate for the center of the node.
+node, edge   | x         | For nodes, the x-coordinate for the center of the node. For edges the x-coordinate for the center of the edge label.
+node, edge   | y         | For nodes, the y-coordinate for the center of the node. For edges the y-coordinate for the center of the edge label.
 edge   | points    | An array of { x, y } pairs for the control points of the edge.
 
 ## Third Party Examples
