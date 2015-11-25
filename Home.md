@@ -205,6 +205,7 @@ The layout can be configured by either setting the properties in the table below
 Object | Attribute   | Default | Description
 ------ | ----------- | ------- | -----------
 graph  | rankdir     | TB      | Direction for rank nodes. Can be `TB`, `BT`, `LR`, or `RL`, where T = top, B = bottom, L = left, and R = right.
+graph  | align       | TB      | Alignment for rank nodes. Can be `UL`, `UR`, `DL`, or `DR`, where U = up, D = down, L = left, and R = right.
 graph  | nodesep     | 50      | Number of pixels that separate nodes horizontally in the layout.
 graph  | edgesep     | 10      | Number of pixels that separate edges horizontally in the layout.
 graph  | ranksep     | 50      | Number of pixels between each rank in the layout.
