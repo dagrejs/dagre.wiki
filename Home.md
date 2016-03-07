@@ -251,7 +251,7 @@ highlight paths, collapse subgraphs, view detailed node information, and more!
 browser. It uses a custom renderer with dagre to draw the diagrams in an
 HTML5 canvas.
 
-[Cytoscape.js](http://js.cytoscape.org) is a fully featured graph theory library that has [support for Dagre as a layout](http://js.cytoscape.org/#layouts/dagre).
+[Cytoscape.js](http://js.cytoscape.org) is a fully featured graph theory library that has [support for Dagre as a layout](https://github.com/cytoscape/cytoscape.js-dagre).
 
 ## Recommended Reading
 
