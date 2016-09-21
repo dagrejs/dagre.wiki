@@ -211,6 +211,8 @@ graph  | edgesep     | 10      | Number of pixels that separate edges horizontal
 graph  | ranksep     | 50      | Number of pixels between each rank in the layout.
 graph  | marginx     | 0       | Number of pixels to use as a margin around the left and right of the graph.
 graph  | marginy     | 0       | Number of pixels to use as a margin around the top and bottom of the graph.
+graph  | acyclicer   | undefined         | If set to `greedy`, uses a greedy heuristic for finding a feedback arc set for a graph. A feedback arc set is a set of edges that can be removed to make a graph acyclic.
+graph  | ranker      | `network-simplex` | Type of algorithm to assigns a rank to each node in the input graph. Possible values: `network-simplex`, `tight-tree` or `longest-path`
 node   | width       | 0       | The width of the node in pixels.
 node   | height      | 0       | The height of the node in pixels.
 edge   | minlen      | 1       | The number of ranks to keep between the source and target of the edge.
