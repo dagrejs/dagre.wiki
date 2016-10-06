@@ -159,7 +159,7 @@ with the following code:
 dagre.layout(g);
 ```
 
-The graph is update with layout information. Nodes get the following properties:
+The graph is updated with layout information. Nodes get the following properties:
 
 * **x** - the x-coordinate of the center of the node
 * **y** - the y-coordinate of the center of the node
