@@ -16,7 +16,7 @@ the client-side.
     * [The Output Graph](#output-graph)
 * [Third-party Examples](#third-party-examples)
 * [Recommended Reading](#recommended-reading)
-* [Bug Tracking](/cpettitt/dagre/issues)
+* [Bug Tracking](/dagrejs/dagre/issues)
 * [[Contributing]]
 * [License](#license)
 
@@ -56,15 +56,15 @@ You can install dagre with bower using the following command:
 
 You can get the latest browser-ready scripts:
 
-* [dagre.js](http://cpettitt.github.io/project/dagre/latest/dagre.js)
-* [dagre.min.js](http://cpettitt.github.io/project/dagre/latest/dagre.min.js)
+* [dagre.js](https://dagrejs.github.io/project/dagre/latest/dagre.js)
+* [dagre.min.js](https://dagrejs.github.io/project/dagre/latest/dagre.min.js)
 
-You can also get the scripts for a particular version. For example, to get v0.5.1:
+You can also get the scripts for a particular version. For example, to get v0.7.5:
 
-* [dagre.js](http://cpettitt.github.io/project/dagre/v0.5.1/dagre.js)
-* [dagre.min.js](http://cpettitt.github.io/project/dagre/v0.5.1/dagre.min.js)
+* [dagre.js](https://dagrejs.github.io/project/dagre/v0.7.5/dagre.js)
+* [dagre.min.js](https://dagrejs.github.io/project/dagre/v0.7.5/dagre.min.js)
 
-Look at the [releases page](https://github.com/cpettitt/dagre/releases) to find a list of versions.
+Look at the [releases page](https://github.com/dagrejs/dagre/releases) to find a list of versions.
 
 ### Source Build
 
@@ -87,7 +87,7 @@ dagre.
 
 There are a few options for rendering:
 
-* [dagre-d3](https://github.com/cpettitt/dagre-d3) is a D3-based renderer for
+* [dagre-d3](https://github.com/dagrejs/dagre-d3) is a D3-based renderer for
   dagre.
 * [JointJS](http://www.jointjs.com/) is a renderer that provides facilities for editing a graph after
   it has been rendered.
@@ -99,7 +99,7 @@ First we need to load the dagre library. In an HTML page you do this by adding
 the following snippet:
 
 ```html
-<script src="http://PATH/TO/dagre.min.js"></script>
+<script src="https://PATH/TO/dagre.min.js"></script>
 ```
 
 In node.js you use:
@@ -108,9 +108,9 @@ In node.js you use:
 var dagre = require("dagre");
 ```
 
-We use [graphlib](https://github.com/cpettitt/graphlib) to create graphs in
+We use [graphlib](https://github.com/dagrejs/graphlib) to create graphs in
 dagre, so its probably worth taking a look at its
-[API](https://github.com/cpettitt/graphlib/wiki/API-Reference).
+[API](https://github.com/dagrejs/graphlib/wiki/API-Reference).
 Graphlib comes bundled with dagre. In this section, we'll show you how to
 create a simple graph.
 
@@ -292,4 +292,4 @@ Reduction."*
 
 ## License
 
-Dagre is licensed under the terms of the MIT License. See [LICENSE](/cpettitt/dagre/blob/master/LICENSE) for details.
+Dagre is licensed under the terms of the MIT License. See [LICENSE](/dagrejs/dagre/blob/master/LICENSE) for details.
