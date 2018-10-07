@@ -255,6 +255,8 @@ HTML5 canvas.
 
 [Cytoscape.js](http://js.cytoscape.org) is a fully featured graph theory library that has [support for Dagre as a layout](https://github.com/cytoscape/cytoscape.js-dagre).
 
+[TensorBoard](https://www.tensorflow.org/guide/graph_viz) is a suite of web applications for inspecting and understanding your TensorFlow runs and graphs.
+
 ## Recommended Reading
 
 This work was produced by taking advantage of many papers and books. If you're
