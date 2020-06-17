@@ -81,7 +81,7 @@ of the project.
 
 ### A Note on Rendering
 
-As mentioned above, dagre's focus in on graph layout only. This means that you
+As mentioned above, dagre's focus is on graph layout only. This means that you
 need something to actually render the graphs with the layout information from
 dagre.
 
