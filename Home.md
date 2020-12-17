@@ -239,7 +239,7 @@ edge   | points    | An array of { x, y } pairs for the control points of the ed
 Dagre has been included as a part of some very cool projects. Here are just a
 few that stand out:
 
-[JointJS](http://www.jointjs.com/) has a plugin that uses dagre for layout. JointJS focuses on
+[JointJS](https://www.jointjs.com/opensource) has a plugin that uses dagre for layout. JointJS focuses on
 rendering and interaction with diagrams, which synergizes well with Dagre. If
 you want the ability to move nodes and manipulate edges interactively, this is
 a good place to start!
