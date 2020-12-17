@@ -89,7 +89,7 @@ There are a few options for rendering:
 
 * [dagre-d3](https://github.com/dagrejs/dagre-d3) is a D3-based renderer for
   dagre.
-* [JointJS](http://www.jointjs.com/) is a renderer that provides facilities for editing a graph after
+* [JointJS](https://www.jointjs.com/opensource) is a renderer that provides facilities for editing a graph after
   it has been rendered.
 * [Cytoscape.js](http://js.cytoscape.org/) is a complete graph library, supporting visualisation and analysis usecases, that can use Dagre as a layout.  Cytoscape.js has sophisticated rendering that is specified by CSS-like stylesheets.
 
