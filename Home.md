@@ -264,7 +264,7 @@ interested in how dagre works internally here are some of the most important
 papers to read.
 
 The general skeleton for Dagre comes from [*Gansner, et al., "A Technique for
-Drawing Directed Graphs"*](http://www.graphviz.org/Documentation/TSE93.pdf), which gives both an excellent high level overview of
+Drawing Directed Graphs"*](https://graphviz.org/Documentation/TSE93.pdf), which gives both an excellent high level overview of
 the phases involved in layered drawing as well as diving into the details and
 problems of each of the phases. Besides the basic skeleton, we specifically
 used the technique described in the paper to produce an acyclic graph, and we
