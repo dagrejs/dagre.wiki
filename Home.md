@@ -44,13 +44,7 @@ Before installing this library you need to install the [npm package manager](htt
 
 To get dagre from npm, use:
 
-    $ npm install dagre
-
-### Bower Install
-
-You can install dagre with bower using the following command:
-
-    $ bower install dagre
+    $ npm install @dagrejs/dagre
 
 ### Browser Scripts
 
