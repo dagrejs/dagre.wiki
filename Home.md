@@ -2,7 +2,7 @@ Dagre is a JavaScript library that makes it easy to lay out directed graphs on
 the client-side.
 
 # Table of Contents
- 
+
 * [Design Priorities](#design-priorities)
 * [Installing](#installing)
     * [npm Install](#npm-install)
